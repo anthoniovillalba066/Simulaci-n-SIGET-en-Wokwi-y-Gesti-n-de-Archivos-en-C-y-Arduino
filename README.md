@@ -1,0 +1,1 @@
+# Simulaci-n-SIGET-en-Wokwi-y-Gesti-n-de-Archivos-en-C-y-Arduino
